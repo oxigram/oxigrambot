@@ -81,3 +81,7 @@ magick -size 640x640 xc:'#FFF8F1' /tmp/logo.png -gravity center -composite \
 Telegram can't say which photo is set, so the bot keeps the hash of the one it
 uploaded in `profile_photo.sha256` next to the session file and uploads again only
 when the image changes.
+
+## License
+
+[MIT](LICENSE)

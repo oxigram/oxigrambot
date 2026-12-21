@@ -4,6 +4,9 @@ version = "0.1.0"
 description = "Telegram helper bot for oxigram: search methods, types, enums, filters, errors and the raw API"
 readme = "README.md"
 requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Amano LLC", email = "contact@amanoteam.com" }]
 dependencies = ["oxigram>=0.4"]
 
 [project.scripts]

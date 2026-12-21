@@ -1,0 +1,27 @@
+[project]
+name = "oxigrambot"
+version = "0.1.0"
+description = "Telegram helper bot for oxigram: search methods, types, enums, filters, errors and the raw API"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["oxigram>=0.4"]
+
+[project.scripts]
+oxigrambot = "oxigrambot.__main__:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

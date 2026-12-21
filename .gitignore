@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.env
+sessions/
+*.session
+*.session-journal
+.pytest_cache/
+.ruff_cache/
